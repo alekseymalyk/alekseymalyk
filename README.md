@@ -1,10 +1,26 @@
-<picture><img src="assets/header.svg" width="100%" alt="Hi, I'm Aleksey. Python developer"></picture>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/shiba-s.svg">
+  <img src="assets/shiba.svg" width="100%" alt="Pixel shiba running along a contribution graph">
+</picture>
+</p>
 
-I study at Simon Kuznets Kharkiv National University of Economics and work on the backend of its official app.
+Python developer, studying at Simon Kuznets Kharkiv National University of Economics. I work on the backend of its official app.
 
-- **[PNS Dashboard](https://pns-dashboard.com)**: grades, attendance, schedule and deadlines from Moodle on one screen, plus a Telegram bot. 140+ students
-- **[PNS Clean Grades](https://github.com/PNS-Dashboard/pns-clean-grades)**: browser extension that hides old courses from the Moodle grades page
-- **[Travel Planner](https://github.com/alekseymalyk/TravelPlaner)**: REST API for trips with places from the Art Institute of Chicago
+<table>
+<tr>
+<td><a href="https://pns-dashboard.com"><b>PNS Dashboard</b></a></td>
+<td>University grades, schedule and deadlines on one screen, with a Telegram bot</td>
+</tr>
+<tr>
+<td><a href="https://github.com/PNS-Dashboard/pns-clean-grades"><b>PNS Clean Grades</b></a></td>
+<td>Browser extension that hides old courses in Moodle</td>
+</tr>
+<tr>
+<td><a href="https://github.com/alekseymalyk/TravelPlaner"><b>Travel Planner</b></a></td>
+<td>REST API for planning trips</td>
+</tr>
+</table>
 
 <p>
 <kbd><picture><img src="https://cdn.simpleicons.org/python/848d97" width="18" height="18" align="absmiddle" alt=""></picture>&nbsp;Python</kbd>
@@ -20,7 +36,7 @@ I study at Simon Kuznets Kharkiv National University of Economics and work on th
 <details>
 <summary>Do not press</summary>
 <br>
-<img src="assets/sleep.svg" width="320" alt="Pixel shiba is sleeping">
+<picture><img src="assets/sleep.svg" width="320" alt="Pixel shiba is sleeping"></picture>
 
 Shh. The code reviewer is sleeping.
 
