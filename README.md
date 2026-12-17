@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Hi, I'm Aleksey. Python developer, I build things students actually use">
 
-[![pns-dashboard.com](https://img.shields.io/badge/pns--dashboard.com-21409a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pns-dashboard.com)
+[![pns-dashboard.com](https://img.shields.io/badge/pns--dashboard.com-8b723e?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pns-dashboard.com)
 [![Telegram](https://img.shields.io/badge/project_news-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/pnsdashboard)
 [![Organization](https://img.shields.io/badge/PNS--Dashboard-24292f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PNS-Dashboard)
 

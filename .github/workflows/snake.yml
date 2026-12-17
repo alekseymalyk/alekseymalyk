@@ -17,8 +17,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#e9974b&color_dots=#ebedf0,#c3d1fa,#7f9cf0,#4c6fd6,#21409a
-            dist/snake-dark.svg?color_snake=#e9974b&color_dots=#161b22,#21409a,#3a5fcc,#7f9cf0,#b9c9fb
+            dist/snake.svg?color_snake=#1c191c&color_dots=#ebedf0,#eadfc4,#d9bf87,#b8934f,#8b723e
+            dist/snake-dark.svg?color_snake=#f3f0e7&color_dots=#161b22,#4a3c22,#7d6437,#b39355,#e3c88f
       # гілка output завжди з одного коміту: історія картинок не потрібна
       - run: |
           cd dist && git init -q -b output && git add .
