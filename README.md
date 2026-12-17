@@ -12,8 +12,8 @@ Now working on the backend of the official university app: Django and MySQL.
 <p>
 <a href="https://pns-dashboard.com">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/dashboard-s.svg">
-  <img src="assets/dashboard.svg" width="100%" alt="PNS Dashboard: grades, attendance, schedule and deadlines from Moodle on one screen, plus a Telegram bot. Live, 140+ students">
+  <source media="(max-width: 600px)" srcset="assets/card-dashboard-s.svg">
+  <img src="assets/card-dashboard.svg" width="100%" alt="PNS Dashboard: grades, attendance, schedule and deadlines from Moodle on one screen, plus a Telegram bot. Live, 140+ students">
 </picture>
 </a>
 </p>
@@ -21,8 +21,8 @@ Now working on the backend of the official university app: Django and MySQL.
 <p>
 <a href="https://github.com/PNS-Dashboard/pns-clean-grades">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/extension-s.svg">
-  <img src="assets/extension.svg" width="100%" alt="PNS Clean Grades: browser extension that hides old courses from the Moodle grades page. JavaScript. Firefox, Chrome, Safari">
+  <source media="(max-width: 600px)" srcset="assets/card-extension-s.svg">
+  <img src="assets/card-extension.svg" width="100%" alt="PNS Clean Grades: browser extension that hides old courses from the Moodle grades page. JavaScript. Firefox, Chrome, Safari">
 </picture>
 </a>
 </p>
@@ -30,8 +30,8 @@ Now working on the backend of the official university app: Django and MySQL.
 <p>
 <a href="https://github.com/alekseymalyk/TravelPlaner">
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/travel-s.svg">
-  <img src="assets/travel.svg" width="100%" alt="Travel Planner: REST API for trips with places from the Art Institute of Chicago. Django REST Framework, Docker, OpenAPI">
+  <source media="(max-width: 600px)" srcset="assets/card-travel-s.svg">
+  <img src="assets/card-travel.svg" width="100%" alt="Travel Planner: REST API for trips with places from the Art Institute of Chicago. Django REST Framework, Docker, OpenAPI">
 </picture>
 </a>
 </p>
@@ -39,8 +39,8 @@ Now working on the backend of the official university app: Django and MySQL.
 ## Stack
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/stack-s.svg">
-  <img src="assets/stack.svg" width="100%" alt="Backend: Python, FastAPI, Django. Data: SQLite, MySQL. Infrastructure: Docker, Nginx, Linux, GitHub Actions. Frontend: React, TypeScript, Tailwind">
+  <source media="(max-width: 600px)" srcset="assets/card-stack-s.svg">
+  <img src="assets/card-stack.svg" width="100%" alt="Backend: Python, FastAPI, Django. Data: SQLite, MySQL. Infrastructure: Docker, Nginx, Linux, GitHub Actions. Frontend: React, TypeScript, Tailwind">
 </picture>
 
 ## Contributions
