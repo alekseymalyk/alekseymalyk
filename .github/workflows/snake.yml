@@ -1,0 +1,26 @@
+name: Snake
+
+on:
+  schedule: [{ cron: "17 3 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main] }
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#e9974b&color_dots=#ebedf0,#c3d1fa,#7f9cf0,#4c6fd6,#21409a
+            dist/snake-dark.svg?color_snake=#e9974b&color_dots=#161b22,#21409a,#3a5fcc,#7f9cf0,#b9c9fb
+      # гілка output завжди з одного коміту: історія картинок не потрібна
+      - run: |
+          cd dist && git init -q -b output && git add .
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "snake"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
