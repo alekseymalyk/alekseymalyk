@@ -9,14 +9,17 @@ Python developer, studying at Simon Kuznets Kharkiv National University of Econo
 
 <table>
 <tr>
+<td width="52"><picture><img src="assets/dashboard.svg" width="24" align="absmiddle" alt=""></picture></td>
 <td><a href="https://pns-dashboard.com"><b>PNS Dashboard</b></a></td>
 <td>University grades, schedule and deadlines on one screen, with a Telegram bot</td>
 </tr>
 <tr>
+<td width="52"><picture><img src="assets/extension.svg" width="24" align="absmiddle" alt=""></picture></td>
 <td><a href="https://github.com/PNS-Dashboard/pns-clean-grades"><b>PNS Clean Grades</b></a></td>
 <td>Browser extension that hides old courses in Moodle</td>
 </tr>
 <tr>
+<td width="52"><picture><img src="assets/travel.svg" width="24" align="absmiddle" alt=""></picture></td>
 <td><a href="https://github.com/alekseymalyk/TravelPlaner"><b>Travel Planner</b></a></td>
 <td>REST API for planning trips</td>
 </tr>
